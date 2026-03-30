@@ -1,0 +1,1895 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Subprime – Premium Subscriptions at Affordable Prices</title>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&family=Poppins:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <style>
+        :root {
+            --gold: #F5A623;
+            --gold-dark: #d4891a;
+            --teal: #0B9E8A;
+            --teal-dark: #087a6a;
+            --navy: #1a2340;
+            --navy-light: #243060;
+            --sky: #e8f4fd;
+            --sky2: #d0eaf8;
+            --white: #ffffff;
+            --gray: #6b7280;
+            --light: #f0f7ff;
+            --card-bg: #ffffff;
+            --text: #1a2340;
+            --radius: 18px;
+            --shadow: 0 4px 24px rgba(11, 158, 138, 0.10);
+            --shadow-gold: 0 4px 18px rgba(245, 166, 35, 0.18);
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Nunito', sans-serif;
+            background: var(--light);
+            color: var(--text);
+            overflow-x: hidden;
+        }
+
+        /* ── NAV ── */
+        nav {
+            background: var(--white);
+            box-shadow: 0 2px 16px rgba(11, 158, 138, 0.09);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            padding: 0 5vw;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            height: 64px;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            font-family: 'Poppins', sans-serif;
+            font-weight: 800;
+            font-size: 1.35rem;
+            color: var(--navy);
+        }
+
+        .logo-icon {
+            width: 38px;
+            height: 38px;
+            background: linear-gradient(135deg, var(--teal), var(--gold));
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.1rem;
+            color: #fff;
+            font-weight: 900;
+        }
+
+        .nav-links {
+            display: flex;
+            align-items: center;
+            gap: 28px;
+            list-style: none;
+        }
+
+        .nav-links a {
+            text-decoration: none;
+            color: var(--gray);
+            font-weight: 600;
+            font-size: .95rem;
+            transition: color .2s;
+        }
+
+        .nav-links a:hover {
+            color: var(--teal);
+        }
+
+        .btn-nav {
+            background: linear-gradient(135deg, var(--teal), var(--teal-dark));
+            color: #fff !important;
+            padding: 9px 22px;
+            border-radius: 50px;
+            font-weight: 700;
+            font-size: .92rem;
+            box-shadow: var(--shadow);
+            transition: transform .2s, box-shadow .2s !important;
+        }
+
+        .btn-nav:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 24px rgba(11, 158, 138, 0.25) !important;
+        }
+
+        .hamburger {
+            display: none;
+            flex-direction: column;
+            gap: 5px;
+            cursor: pointer;
+        }
+
+        .hamburger span {
+            width: 24px;
+            height: 2.5px;
+            background: var(--navy);
+            border-radius: 2px;
+        }
+
+        /* ── HERO ── */
+        #home {
+            background: linear-gradient(135deg, #e8f7f5 0%, #f0f7ff 50%, #fff8ed 100%);
+            padding: 60px 5vw 50px;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 40px;
+            align-items: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        #home::before {
+            content: '';
+            position: absolute;
+            top: -80px;
+            right: -80px;
+            width: 350px;
+            height: 350px;
+            background: radial-gradient(circle, rgba(11, 158, 138, 0.12), transparent 70%);
+            border-radius: 50%;
+        }
+
+        .hero-text h1 {
+            font-family: 'Poppins', sans-serif;
+            font-size: clamp(1.8rem, 4vw, 2.8rem);
+            font-weight: 800;
+            line-height: 1.2;
+            color: var(--navy);
+        }
+
+        .hero-text h1 span {
+            color: var(--gold);
+        }
+
+        .hero-text p {
+            color: var(--gray);
+            margin: 14px 0 22px;
+            font-size: 1.05rem;
+            line-height: 1.6;
+        }
+
+        .hero-checks {
+            display: flex;
+            flex-direction: column;
+            gap: 7px;
+            margin-bottom: 28px;
+        }
+
+        .hero-checks li {
+            list-style: none;
+            display: flex;
+            align-items: center;
+            gap: 9px;
+            font-weight: 600;
+            font-size: .96rem;
+        }
+
+        .hero-checks li::before {
+            content: '✓';
+            color: var(--teal);
+            font-weight: 900;
+            font-size: 1rem;
+        }
+
+        .hero-btns {
+            display: flex;
+            gap: 14px;
+            flex-wrap: wrap;
+        }
+
+        .btn-primary {
+            background: linear-gradient(135deg, var(--gold), var(--gold-dark));
+            color: #fff;
+            padding: 13px 30px;
+            border-radius: 50px;
+            font-weight: 800;
+            font-size: 1rem;
+            border: none;
+            cursor: pointer;
+            text-decoration: none;
+            display: inline-block;
+            box-shadow: var(--shadow-gold);
+            transition: transform .2s, box-shadow .2s;
+        }
+
+        .btn-primary:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 8px 28px rgba(245, 166, 35, 0.35);
+        }
+
+        .btn-outline {
+            background: transparent;
+            color: var(--navy);
+            padding: 12px 28px;
+            border-radius: 50px;
+            font-weight: 700;
+            font-size: 1rem;
+            border: 2px solid var(--navy);
+            cursor: pointer;
+            text-decoration: none;
+            display: inline-block;
+            transition: all .2s;
+        }
+
+        .btn-outline:hover {
+            background: var(--navy);
+            color: #fff;
+        }
+
+        .hero-apps {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 12px;
+        }
+
+        .app-tile {
+            background: var(--white);
+            border-radius: var(--radius);
+            padding: 14px 18px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 800;
+            font-size: 1rem;
+            box-shadow: var(--shadow);
+            gap: 8px;
+            transition: transform .2s;
+        }
+
+        .app-tile:hover {
+            transform: translateY(-3px);
+        }
+
+        .app-tile.spotify {
+            color: #1DB954;
+        }
+
+        .app-tile.netflix {
+            color: #E50914;
+        }
+
+        .app-tile.chatgpt {
+            color: #10A37F;
+        }
+
+        .app-tile.prime {
+            color: #00A8E0;
+        }
+
+        .app-tile.apple {
+            color: #555;
+        }
+
+        .app-tile.jiosaavn {
+            color: #2BC5B4;
+        }
+
+        .app-tile.disney {
+            color: #0D3B8E;
+        }
+
+        .app-tile.canva {
+            color: #00C4CC;
+        }
+
+        .app-tile.bgmi {
+            color: #e85c0d;
+        }
+
+        /* ── STATS BAR ── */
+        .stats-bar {
+            background: var(--white);
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 0;
+            box-shadow: 0 2px 16px rgba(11, 158, 138, 0.08);
+        }
+
+        .stat-item {
+            padding: 18px 36px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            border-right: 1px solid #e8f0f7;
+        }
+
+        .stat-item:last-child {
+            border-right: none;
+        }
+
+        .stat-icon {
+            font-size: 1.3rem;
+        }
+
+        .stat-val {
+            font-weight: 800;
+            font-size: 1.05rem;
+            color: var(--navy);
+        }
+
+        .stat-label {
+            color: var(--gray);
+            font-size: .85rem;
+            font-weight: 600;
+        }
+
+        /* ── SECTIONS SHARED ── */
+        section {
+            padding: 60px 5vw;
+        }
+
+        .section-title {
+            text-align: center;
+            font-family: 'Poppins', sans-serif;
+            font-size: clamp(1.5rem, 3vw, 2rem);
+            font-weight: 800;
+            color: var(--navy);
+            margin-bottom: 8px;
+        }
+
+        .section-title span {
+            color: var(--gold);
+        }
+
+        .section-sub {
+            text-align: center;
+            color: var(--gray);
+            font-size: .97rem;
+            margin-bottom: 36px;
+        }
+
+        /* ── WHY CHOOSE ── */
+        #why {
+            background: linear-gradient(180deg, var(--light) 0%, #e8f7f5 100%);
+        }
+
+        .why-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 18px;
+        }
+
+        .why-card {
+            background: var(--white);
+            border-radius: var(--radius);
+            padding: 24px 20px;
+            text-align: center;
+            box-shadow: var(--shadow);
+            transition: transform .2s, box-shadow .2s;
+        }
+
+        .why-card:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 8px 32px rgba(11, 158, 138, 0.15);
+        }
+
+        .why-icon {
+            font-size: 2.2rem;
+            margin-bottom: 12px;
+        }
+
+        .why-card h3 {
+            font-weight: 800;
+            font-size: 1rem;
+            color: var(--navy);
+            margin-bottom: 8px;
+        }
+
+        .why-card p {
+            color: var(--gray);
+            font-size: .88rem;
+            line-height: 1.5;
+        }
+
+        .why-tags {
+            background: var(--white);
+            border-radius: var(--radius);
+            padding: 16px 24px;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 10px;
+            margin-top: 18px;
+            box-shadow: var(--shadow);
+        }
+
+        .tag {
+            background: var(--sky);
+            color: var(--teal);
+            padding: 7px 16px;
+            border-radius: 50px;
+            font-weight: 700;
+            font-size: .87rem;
+        }
+
+        /* ── APPS GRID ── */
+        #apps {
+            background: var(--white);
+        }
+
+        .apps-tabs {
+            display: flex;
+            justify-content: center;
+            gap: 10px;
+            flex-wrap: wrap;
+            margin-bottom: 30px;
+        }
+
+        .tab-btn {
+            background: var(--sky);
+            color: var(--navy);
+            border: none;
+            padding: 10px 22px;
+            border-radius: 50px;
+            font-weight: 700;
+            font-size: .9rem;
+            cursor: pointer;
+            transition: all .2s;
+        }
+
+        .tab-btn.active,
+        .tab-btn:hover {
+            background: linear-gradient(135deg, var(--teal), var(--teal-dark));
+            color: #fff;
+        }
+
+        .apps-section {
+            display: none;
+        }
+
+        .apps-section.active {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 20px;
+        }
+
+        /* ── PRICING CARD ── */
+        .price-card {
+            background: var(--card-bg);
+            border-radius: var(--radius);
+            padding: 26px 22px;
+            box-shadow: var(--shadow);
+            border: 2px solid transparent;
+            transition: all .25s;
+        }
+
+        .price-card:hover {
+            border-color: var(--teal);
+            transform: translateY(-4px);
+            box-shadow: 0 8px 32px rgba(11, 158, 138, 0.15);
+        }
+
+        .price-card-header {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            margin-bottom: 20px;
+        }
+
+        .price-card-logo {
+            font-weight: 900;
+            font-size: 1.2rem;
+        }
+
+        .price-card-logo.spotify {
+            color: #1DB954;
+        }
+
+        .price-card-logo.netflix {
+            color: #E50914;
+        }
+
+        .price-card-logo.chatgpt {
+            color: #10A37F;
+        }
+
+        .price-card-logo.prime {
+            color: #00A8E0;
+        }
+
+        .price-card-logo.apple {
+            color: #555;
+        }
+
+        .price-card-logo.jiosaavn {
+            color: #2BC5B4;
+        }
+
+        .price-card-logo.disney {
+            color: #0D3B8E;
+        }
+
+        .price-card-logo.canva {
+            color: #00C4CC;
+        }
+
+        .price-card-logo.bgmi {
+            color: #e85c0d;
+        }
+
+        .price-rows {
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+            margin-bottom: 20px;
+        }
+
+        .price-row {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 7px 12px;
+            border-radius: 9px;
+            background: var(--sky);
+        }
+
+        .price-row .dur {
+            font-weight: 700;
+            font-size: .9rem;
+            color: var(--gray);
+        }
+
+        .price-row .amt {
+            font-weight: 900;
+            font-size: 1.05rem;
+            color: var(--navy);
+        }
+
+        .btn-get {
+            display: block;
+            width: 100%;
+            padding: 12px;
+            background: linear-gradient(135deg, var(--gold), var(--gold-dark));
+            color: #fff;
+            border: none;
+            border-radius: 50px;
+            font-weight: 800;
+            font-size: .97rem;
+            cursor: pointer;
+            text-align: center;
+            transition: all .2s;
+        }
+
+        .btn-get:hover {
+            transform: scale(1.02);
+            box-shadow: var(--shadow-gold);
+        }
+
+        /* ── HOW IT WORKS ── */
+        #how {
+            background: linear-gradient(180deg, #e8f7f5 0%, var(--light) 100%);
+        }
+
+        .steps {
+            display: flex;
+            flex-direction: column;
+            gap: 24px;
+            max-width: 700px;
+            margin: 0 auto;
+        }
+
+        .step {
+            background: var(--white);
+            border-radius: var(--radius);
+            padding: 28px 30px;
+            display: flex;
+            gap: 24px;
+            align-items: center;
+            box-shadow: var(--shadow);
+            transition: transform .2s;
+        }
+
+        .step:hover {
+            transform: translateX(6px);
+        }
+
+        .step-num {
+            min-width: 52px;
+            height: 52px;
+            background: linear-gradient(135deg, var(--gold), var(--gold-dark));
+            color: #fff;
+            font-family: 'Poppins', sans-serif;
+            font-weight: 900;
+            font-size: 1.4rem;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            box-shadow: var(--shadow-gold);
+        }
+
+        .step-body h3 {
+            font-family: 'Poppins', sans-serif;
+            font-weight: 800;
+            font-size: 1.1rem;
+            color: var(--navy);
+            margin-bottom: 8px;
+        }
+
+        .step-body ul {
+            list-style: none;
+            display: flex;
+            flex-direction: column;
+            gap: 5px;
+        }
+
+        .step-body ul li {
+            color: var(--gray);
+            font-size: .92rem;
+            display: flex;
+            gap: 7px;
+            align-items: center;
+        }
+
+        .step-body ul li::before {
+            content: '✓';
+            color: var(--teal);
+            font-weight: 900;
+        }
+
+        .steps-cta {
+            text-align: center;
+            margin-top: 32px;
+        }
+
+        /* ── SUBSCRIPTION DETAILS ── */
+        #details {
+            background: var(--white);
+        }
+
+        .details-grid {
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .detail-card {
+            border-radius: var(--radius);
+            padding: 26px 28px;
+            color: #fff;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+
+        .detail-card.spotify {
+            background: linear-gradient(135deg, #1aa34a, #167d35);
+        }
+
+        .detail-card.netflix {
+            background: linear-gradient(135deg, #e50914, #a30009);
+        }
+
+        .detail-card.chatgpt {
+            background: linear-gradient(135deg, #10A37F, #087a5e);
+        }
+
+        .detail-card.disney {
+            background: linear-gradient(135deg, #0D3B8E, #091d4a);
+        }
+
+        .detail-card.canva {
+            background: linear-gradient(135deg, #00C4CC, #0082a5);
+        }
+
+        .detail-name {
+            font-family: 'Poppins', sans-serif;
+            font-weight: 800;
+            font-size: 1.4rem;
+            margin-bottom: 4px;
+        }
+
+        .detail-features {
+            list-style: none;
+            display: flex;
+            flex-direction: column;
+            gap: 6px;
+        }
+
+        .detail-features li {
+            font-size: .93rem;
+            display: flex;
+            gap: 8px;
+            align-items: center;
+            opacity: .95;
+        }
+
+        .detail-features li::before {
+            content: '✓';
+            font-weight: 900;
+        }
+
+        /* ── ABOUT ── */
+        #about {
+            background: linear-gradient(180deg, var(--light) 0%, #e8f7f5 100%);
+        }
+
+        .about-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 40px;
+            align-items: center;
+        }
+
+        .about-text p {
+            color: var(--gray);
+            line-height: 1.8;
+            font-size: .97rem;
+            margin-bottom: 16px;
+        }
+
+        .mission-card {
+            background: var(--white);
+            border-radius: var(--radius);
+            padding: 24px;
+            box-shadow: var(--shadow);
+        }
+
+        .mission-item {
+            display: flex;
+            gap: 12px;
+            margin-bottom: 18px;
+        }
+
+        .mission-item:last-child {
+            margin-bottom: 0;
+        }
+
+        .mission-dot {
+            width: 10px;
+            height: 10px;
+            border-radius: 50%;
+            background: var(--gold);
+            margin-top: 6px;
+            flex-shrink: 0;
+        }
+
+        .mission-item h4 {
+            font-weight: 800;
+            color: var(--gold);
+            font-size: .97rem;
+            margin-bottom: 4px;
+        }
+
+        .mission-item p {
+            color: var(--gray);
+            font-size: .9rem;
+            line-height: 1.5;
+        }
+
+        .stats-row {
+            display: flex;
+            gap: 24px;
+            margin-top: 24px;
+            flex-wrap: wrap;
+        }
+
+        .stat-box {
+            background: var(--white);
+            border-radius: var(--radius);
+            padding: 18px 24px;
+            flex: 1;
+            min-width: 100px;
+            text-align: center;
+            box-shadow: var(--shadow);
+        }
+
+        .stat-box .val {
+            font-family: 'Poppins', sans-serif;
+            font-weight: 900;
+            font-size: 1.5rem;
+            color: var(--teal);
+        }
+
+        .stat-box .lbl {
+            color: var(--gray);
+            font-size: .82rem;
+            font-weight: 600;
+            margin-top: 3px;
+        }
+
+        /* ── REFUND ── */
+        #refund {
+            background: var(--white);
+        }
+
+        .refund-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 20px;
+        }
+
+        .refund-card {
+            border-radius: var(--radius);
+            padding: 26px;
+            box-shadow: var(--shadow);
+        }
+
+        .refund-card.eligible {
+            background: linear-gradient(135deg, #e8f7f5, var(--white));
+            border: 2px solid var(--teal);
+        }
+
+        .refund-card.non {
+            background: linear-gradient(135deg, #fff2f2, var(--white));
+            border: 2px solid #e57373;
+        }
+
+        .refund-card.replace {
+            background: linear-gradient(135deg, #fff8ed, var(--white));
+            border: 2px solid var(--gold);
+        }
+
+        .refund-card h3 {
+            font-family: 'Poppins', sans-serif;
+            font-weight: 800;
+            font-size: 1.05rem;
+            margin-bottom: 16px;
+            display: flex;
+            gap: 9px;
+            align-items: center;
+        }
+
+        .refund-card ul {
+            list-style: none;
+            display: flex;
+            flex-direction: column;
+            gap: 9px;
+        }
+
+        .refund-card ul li {
+            font-size: .9rem;
+            color: var(--gray);
+            display: flex;
+            gap: 8px;
+            align-items: flex-start;
+            line-height: 1.4;
+        }
+
+        .refund-steps {
+            display: flex;
+            flex-direction: column;
+            gap: 14px;
+            margin-top: 28px;
+            max-width: 500px;
+        }
+
+        .refund-step {
+            background: var(--sky);
+            border-radius: var(--radius);
+            padding: 18px 20px;
+            display: flex;
+            gap: 14px;
+            align-items: flex-start;
+        }
+
+        .step-n {
+            background: var(--teal);
+            color: #fff;
+            font-weight: 900;
+            font-size: .9rem;
+            width: 28px;
+            height: 28px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
+        }
+
+        /* ── TESTIMONIALS ── */
+        #reviews {
+            background: linear-gradient(180deg, var(--light) 0%, #e8f7f5 100%);
+        }
+
+        .reviews-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 20px;
+        }
+
+        .review-card {
+            background: var(--white);
+            border-radius: var(--radius);
+            padding: 24px;
+            box-shadow: var(--shadow);
+            transition: transform .2s;
+        }
+
+        .review-card:hover {
+            transform: translateY(-4px);
+        }
+
+        .review-header {
+            display: flex;
+            align-items: center;
+            gap: 13px;
+            margin-bottom: 14px;
+        }
+
+        .avatar {
+            width: 46px;
+            height: 46px;
+            border-radius: 50%;
+            background: linear-gradient(135deg, var(--teal), var(--gold));
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 900;
+            font-size: 1.1rem;
+            color: #fff;
+        }
+
+        .reviewer-name {
+            font-weight: 800;
+            font-size: .95rem;
+            color: var(--navy);
+        }
+
+        .stars {
+            color: var(--gold);
+            font-size: .95rem;
+        }
+
+        .review-text {
+            color: var(--gray);
+            font-size: .9rem;
+            line-height: 1.6;
+            font-style: italic;
+        }
+
+        /* ── CONTACT ── */
+        #contact {
+            background: var(--white);
+        }
+
+        .contact-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 40px;
+        }
+
+        .contact-methods {
+            display: grid;
+            grid-template-columns: 1fr 1fr 1fr;
+            gap: 14px;
+            margin-bottom: 24px;
+        }
+
+        .contact-method {
+            background: var(--sky);
+            border-radius: var(--radius);
+            padding: 20px 16px;
+            text-align: center;
+            box-shadow: var(--shadow);
+        }
+
+        .contact-method .cm-icon {
+            font-size: 1.8rem;
+            margin-bottom: 8px;
+        }
+
+        .contact-method h4 {
+            font-weight: 800;
+            font-size: .93rem;
+            color: var(--navy);
+            margin-bottom: 4px;
+        }
+
+        .contact-method p {
+            color: var(--gray);
+            font-size: .82rem;
+        }
+
+        .btn-cm {
+            display: block;
+            width: 100%;
+            margin-top: 12px;
+            padding: 9px;
+            background: linear-gradient(135deg, var(--gold), var(--gold-dark));
+            color: #fff;
+            border: none;
+            border-radius: 50px;
+            font-weight: 700;
+            font-size: .87rem;
+            cursor: pointer;
+            text-align: center;
+            text-decoration: none;
+            transition: transform .2s;
+        }
+
+        .btn-cm:hover {
+            transform: scale(1.03);
+        }
+
+        .social-row {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            margin-top: 10px;
+        }
+
+        .social-btn {
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.1rem;
+            text-decoration: none;
+            transition: transform .2s;
+        }
+
+        .social-btn:hover {
+            transform: scale(1.15);
+        }
+
+        .social-btn.tw {
+            background: #1DA1F2;
+            color: #fff;
+        }
+
+        .social-btn.fb {
+            background: #1877F2;
+            color: #fff;
+        }
+
+        .social-btn.ig {
+            background: linear-gradient(135deg, #f09433, #e6683c, #dc2743, #cc2366, #bc1888);
+            color: #fff;
+        }
+
+        .contact-form input,
+        .contact-form textarea {
+            width: 100%;
+            background: var(--sky);
+            border: 2px solid transparent;
+            border-radius: 12px;
+            padding: 13px 16px;
+            font-family: 'Nunito', sans-serif;
+            font-size: .95rem;
+            color: var(--text);
+            outline: none;
+            transition: border-color .2s;
+            resize: none;
+            margin-bottom: 14px;
+        }
+
+        .contact-form input:focus,
+        .contact-form textarea:focus {
+            border-color: var(--teal);
+        }
+
+        .contact-form textarea {
+            height: 110px;
+        }
+
+        .btn-send {
+            width: 100%;
+            padding: 13px;
+            background: linear-gradient(135deg, var(--gold), var(--gold-dark));
+            color: #fff;
+            border: none;
+            border-radius: 50px;
+            font-weight: 800;
+            font-size: 1rem;
+            cursor: pointer;
+            transition: all .2s;
+        }
+
+        .btn-send:hover {
+            transform: translateY(-2px);
+            box-shadow: var(--shadow-gold);
+        }
+
+        .faqs-list {
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+        }
+
+        .faq-item {
+            background: var(--sky);
+            border-radius: 12px;
+            padding: 14px 16px;
+        }
+
+        .faq-item h5 {
+            font-weight: 700;
+            font-size: .9rem;
+            color: var(--navy);
+            margin-bottom: 5px;
+        }
+
+        .faq-item p {
+            color: var(--gray);
+            font-size: .85rem;
+            line-height: 1.5;
+        }
+
+        /* ── AVAILABILITY ── */
+        .availability-bar {
+            background: var(--teal);
+            color: #fff;
+            text-align: center;
+            padding: 13px;
+            font-weight: 700;
+            font-size: .9rem;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+
+        .av-dot {
+            width: 8px;
+            height: 8px;
+            background: #4ade80;
+            border-radius: 50%;
+            display: inline-block;
+        }
+
+        /* ── FOOTER ── */
+        footer {
+            background: var(--navy);
+            color: rgba(255, 255, 255, 0.8);
+            text-align: center;
+            padding: 28px 5vw;
+            font-size: .88rem;
+        }
+
+        footer strong {
+            color: var(--gold);
+        }
+
+        /* ── FLOATING CHAT ── */
+        .chat-fab {
+            position: fixed;
+            bottom: 24px;
+            right: 24px;
+            background: linear-gradient(135deg, var(--teal), var(--teal-dark));
+            color: #fff;
+            width: 56px;
+            height: 56px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.5rem;
+            box-shadow: 0 4px 20px rgba(11, 158, 138, 0.4);
+            cursor: pointer;
+            text-decoration: none;
+            z-index: 200;
+            transition: transform .2s;
+        }
+
+        .chat-fab:hover {
+            transform: scale(1.1);
+        }
+
+        /* ── RESPONSIVE ── */
+        @media(max-width:768px) {
+            #home {
+                grid-template-columns: 1fr;
+            }
+
+            .hero-apps {
+                grid-template-columns: 1fr 1fr 1fr;
+            }
+
+            .about-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .contact-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .contact-methods {
+                grid-template-columns: 1fr;
+            }
+
+            .nav-links {
+                display: none;
+                flex-direction: column;
+                position: absolute;
+                top: 64px;
+                left: 0;
+                width: 100%;
+                background: var(--white);
+                padding: 20px;
+                box-shadow: var(--shadow);
+                gap: 16px;
+            }
+
+            .nav-links.open {
+                display: flex;
+            }
+
+            .hamburger {
+                display: flex;
+            }
+
+            .stat-item {
+                padding: 14px 18px;
+            }
+        }
+
+        @media(max-width:480px) {
+            .hero-apps {
+                grid-template-columns: 1fr 1fr;
+            }
+
+            .stats-bar {
+                gap: 0;
+            }
+        }
+
+        /* ── ANIMATIONS ── */
+        @keyframes fadeUp {
+            from {
+                opacity: 0;
+                transform: translateY(20px)
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0)
+            }
+        }
+
+        .fade-up {
+            animation: fadeUp .55s ease both;
+        }
+
+        .fade-up-2 {
+            animation: fadeUp .55s .1s ease both;
+        }
+
+        .fade-up-3 {
+            animation: fadeUp .55s .2s ease both;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- NAV -->
+    <nav>
+        <div class="logo">
+            <div class="logo-icon">S</div>
+            Subprime
+        </div>
+        <ul class="nav-links" id="navLinks">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#apps">Apps</a></li>
+            <li><a href="#about">About Us</a></li>
+            <li><a href="#refund">Policy</a></li>
+            <li><a href="#contact">Contact</a></li>
+            <li><a href="#apps" class="btn-nav">Browse Plans</a></li>
+        </ul>
+        <div class="hamburger" onclick="toggleMenu()">
+            <span></span><span></span><span></span>
+        </div>
+    </nav>
+
+    <!-- HERO -->
+    <section id="home">
+        <div class="hero-text fade-up">
+            <h1>Premium <span>Subscriptions</span><br>at Affordable Prices</h1>
+            <p>Enjoy Ad-Free Music, HD Streaming & AI Tools — Delivered Instantly</p>
+            <ul class="hero-checks">
+                <li>Instant Activation</li>
+                <li>Secure Payments</li>
+                <li>24/7 Support</li>
+            </ul>
+            <div class="hero-btns">
+                <a href="#apps" class="btn-primary">Browse Plans</a>
+                <a href="#apps" class="btn-outline">View Pricing</a>
+            </div>
+        </div>
+        <div class="hero-apps fade-up-2">
+            <div class="app-tile spotify">🎵 Spotify</div>
+            <div class="app-tile netflix">🎬 Netflix</div>
+            <div class="app-tile chatgpt">🤖 ChatGPT</div>
+            <div class="app-tile prime">📺 Prime</div>
+            <div class="app-tile apple">🍎 Apple Music</div>
+            <div class="app-tile jiosaavn">🎶 JioSaavn</div>
+            <div class="app-tile disney">🏰 Disney+</div>
+            <div class="app-tile canva">🎨 Canva</div>
+            <div class="app-tile bgmi">🎮 BGMI UC</div>
+        </div>
+    </section>
+
+    <!-- STATS BAR -->
+    <div class="stats-bar">
+        <div class="stat-item"><span class="stat-icon">⭐</span>
+            <div>
+                <div class="stat-val">4.9/5</div>
+                <div class="stat-label">Customer Rating</div>
+            </div>
+        </div>
+        <div class="stat-item"><span class="stat-icon">👥</span>
+            <div>
+                <div class="stat-val">500+</div>
+                <div class="stat-label">Happy Customers</div>
+            </div>
+        </div>
+        <div class="stat-item"><span class="stat-icon">🔒</span>
+            <div>
+                <div class="stat-val">100%</div>
+                <div class="stat-label">Secure Checkout</div>
+            </div>
+        </div>
+        <div class="stat-item"><span class="stat-icon">⚡</span>
+            <div>
+                <div class="stat-val">5–15 Min</div>
+                <div class="stat-label">Delivery</div>
+            </div>
+        </div>
+    </div>
+
+    <!-- WHY CHOOSE -->
+    <section id="why">
+        <div class="section-title">Why Choose <span>Subprime?</span></div>
+        <div class="section-sub">Trusted by 500+ Happy Customers Across India</div>
+        <div class="why-grid">
+            <div class="why-card">
+                <div class="why-icon">🔒</div>
+                <h3>Secure Payment</h3>
+                <p>256-bit SSL Encrypted · Verified Payment Gateway · 100% Secure Transactions</p>
+            </div>
+            <div class="why-card">
+                <div class="why-icon">⚡</div>
+                <h3>Instant Delivery</h3>
+                <p>5–15 Minutes Activation · Automated Processing · Instant Order Confirmation</p>
+            </div>
+            <div class="why-card">
+                <div class="why-icon">💬</div>
+                <h3>Dedicated Support</h3>
+                <p>24/7 Live Chat & WhatsApp · Quick Issue Resolution · Replacement Guarantee</p>
+            </div>
+            <div class="why-card">
+                <div class="why-icon">🎁</div>
+                <h3>Best Prices</h3>
+                <p>Affordable plans for everyone · Bundled access · Unbeatable value</p>
+            </div>
+        </div>
+        <div class="why-tags">
+            <span class="tag">7 Days Replacement Policy</span>
+            <span class="tag">No Password Sharing Required</span>
+            <span class="tag">Direct WhatsApp Support</span>
+        </div>
+    </section>
+
+    <!-- APPS & PRICING -->
+    <section id="apps">
+        <div class="section-title">Subscription <span>Plans</span></div>
+        <div class="section-sub">Check out our popular subscription plans at affordable prices</div>
+        <div class="apps-tabs">
+            <button class="tab-btn active" onclick="switchTab('music',this)">🎵 Music</button>
+            <button class="tab-btn" onclick="switchTab('entertainment',this)">🎬 Entertainment</button>
+            <button class="tab-btn" onclick="switchTab('ai',this)">🤖 AI Tools</button>
+            <button class="tab-btn" onclick="switchTab('gaming',this)">🎮 Gaming</button>
+        </div>
+
+        <!-- MUSIC -->
+        <div class="apps-section active" id="tab-music">
+            <div class="price-card">
+                <div class="price-card-header"><span class="price-card-logo spotify">🎵 Spotify Premium</span></div>
+                <div class="price-rows">
+                    <div class="price-row"><span class="dur">1 Month</span><span class="amt">₹59</span></div>
+                    <div class="price-row"><span class="dur">3 Months</span><span class="amt">₹149</span></div>
+                    <div class="price-row"><span class="dur">6 Months</span><span class="amt">₹249</span></div>
+                    <div class="price-row"><span class="dur">1 Year</span><span class="amt">₹399</span></div>
+                </div>
+                <a href="#contact" class="btn-get">Get Started</a>
+            </div>
+            <div class="price-card">
+                <div class="price-card-header"><span class="price-card-logo apple">🍎 Apple Music</span></div>
+                <div class="price-rows">
+                    <div class="price-row"><span class="dur">1 Month</span><span class="amt">₹69</span></div>
+                    <div class="price-row"><span class="dur">3 Months</span><span class="amt">₹179</span></div>
+                    <div class="price-row"><span class="dur">6 Months</span><span class="amt">₹299</span></div>
+                    <div class="price-row"><span class="dur">1 Year</span><span class="amt">₹499</span></div>
+                </div>
+                <a href="#contact" class="btn-get">Get Started</a>
+            </div>
+            <div class="price-card">
+                <div class="price-card-header"><span class="price-card-logo jiosaavn">🎶 JioSaavn Pro</span></div>
+                <div class="price-rows">
+                    <div class="price-row"><span class="dur">1 Month</span><span class="amt">₹79</span></div>
+                    <div class="price-row"><span class="dur">3 Months</span><span class="amt">₹289</span></div>
+                    <div class="price-row"><span class="dur">6 Months</span><span class="amt">₹349</span></div>
+                    <div class="price-row"><span class="dur">1 Year</span><span class="amt">₹599</span></div>
+                </div>
+                <a href="#contact" class="btn-get">Get Started</a>
+            </div>
+        </div>
+
+        <!-- ENTERTAINMENT -->
+        <div class="apps-section" id="tab-entertainment">
+            <div class="price-card">
+                <div class="price-card-header"><span class="price-card-logo netflix">🎬 Netflix</span></div>
+                <div class="price-rows">
+                    <div class="price-row"><span class="dur">1 Month</span><span class="amt">₹149</span></div>
+                    <div class="price-row"><span class="dur">3 Months</span><span class="amt">₹399</span></div>
+                    <div class="price-row"><span class="dur">6 Months</span><span class="amt">₹699</span></div>
+                    <div class="price-row"><span class="dur">1 Year</span><span class="amt">₹1199</span></div>
+                </div>
+                <a href="#contact" class="btn-get">Get Started</a>
+            </div>
+            <div class="price-card">
+                <div class="price-card-header"><span class="price-card-logo prime">📺 Prime Video</span></div>
+                <div class="price-rows">
+                    <div class="price-row"><span class="dur">1 Month</span><span class="amt">₹79</span></div>
+                    <div class="price-row"><span class="dur">3 Months</span><span class="amt">₹199</span></div>
+                    <div class="price-row"><span class="dur">6 Months</span><span class="amt">₹349</span></div>
+                    <div class="price-row"><span class="dur">1 Year</span><span class="amt">₹599</span></div>
+                </div>
+                <a href="#contact" class="btn-get">Get Started</a>
+            </div>
+            <div class="price-card">
+                <div class="price-card-header"><span class="price-card-logo disney">🏰 Disney+ Hotstar</span></div>
+                <div class="price-rows">
+                    <div class="price-row"><span class="dur">1 Month</span><span class="amt">₹49</span></div>
+                    <div class="price-row"><span class="dur">3 Months</span><span class="amt">₹149</span></div>
+                    <div class="price-row"><span class="dur">6 Months</span><span class="amt">₹249</span></div>
+                    <div class="price-row"><span class="dur">1 Year</span><span class="amt">₹399</span></div>
+                </div>
+                <a href="#contact" class="btn-get">Get Started</a>
+            </div>
+        </div>
+
+        <!-- AI -->
+        <div class="apps-section" id="tab-ai">
+            <div class="price-card">
+                <div class="price-card-header"><span class="price-card-logo chatgpt">🤖 ChatGPT Premium</span></div>
+                <div class="price-rows">
+                    <div class="price-row"><span class="dur">1 Month</span><span class="amt">₹199</span></div>
+                    <div class="price-row"><span class="dur">3 Months</span><span class="amt">₹499</span></div>
+                    <div class="price-row"><span class="dur">6 Months</span><span class="amt">₹899</span></div>
+                    <div class="price-row"><span class="dur">1 Year</span><span class="amt">₹599</span></div>
+                </div>
+                <a href="#contact" class="btn-get">Get Started</a>
+            </div>
+            <div class="price-card">
+                <div class="price-card-header"><span class="price-card-logo canva">🎨 Canva Pro</span></div>
+                <div class="price-rows">
+                    <div class="price-row"><span class="dur">1 Month</span><span class="amt">₹99</span></div>
+                    <div class="price-row"><span class="dur">3 Months</span><span class="amt">₹249</span></div>
+                    <div class="price-row"><span class="dur">6 Months</span><span class="amt">₹449</span></div>
+                    <div class="price-row"><span class="dur">1 Year</span><span class="amt">₹599</span></div>
+                </div>
+                <a href="#contact" class="btn-get">Get Started</a>
+            </div>
+        </div>
+
+        <!-- GAMING -->
+        <div class="apps-section" id="tab-gaming">
+            <div class="price-card">
+                <div class="price-card-header"><span class="price-card-logo bgmi">🎮 BGMI UC</span></div>
+                <div class="price-rows">
+                    <div class="price-row"><span class="dur">100 UC</span><span class="amt">₹79</span></div>
+                    <div class="price-row"><span class="dur">300 UC</span><span class="amt">₹199</span></div>
+                    <div class="price-row"><span class="dur">600 UC</span><span class="amt">₹379</span></div>
+                    <div class="price-row"><span class="dur">1500 UC</span><span class="amt">₹899</span></div>
+                </div>
+                <a href="#contact" class="btn-get">Get Started</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- SUBSCRIPTION DETAILS -->
+    <section id="details">
+        <div class="section-title">Plan <span>Features</span></div>
+        <div class="section-sub">Everything included in your subscription</div>
+        <div class="details-grid">
+            <div class="detail-card spotify">
+                <div>
+                    <div class="detail-name">🎵 Spotify Premium</div>
+                </div>
+                <ul class="detail-features">
+                    <li>Ad-free music</li>
+                    <li>Offline download</li>
+                    <li>High quality audio</li>
+                    <li>Unlimited skips</li>
+                </ul>
+            </div>
+            <div class="detail-card netflix">
+                <div>
+                    <div class="detail-name">🎬 Netflix</div>
+                </div>
+                <ul class="detail-features">
+                    <li>Movies & Web Series</li>
+                    <li>HD / Ultra HD streaming</li>
+                    <li>Multi-device support</li>
+                </ul>
+            </div>
+            <div class="detail-card chatgpt">
+                <div>
+                    <div class="detail-name">🤖 ChatGPT Premium</div>
+                </div>
+                <ul class="detail-features">
+                    <li>Fast responses</li>
+                    <li>Advanced AI models</li>
+                    <li>Priority access</li>
+                </ul>
+            </div>
+            <div class="detail-card disney">
+                <div>
+                    <div class="detail-name">🏰 Disney+ Hotstar</div>
+                </div>
+                <ul class="detail-features">
+                    <li>Movies, Web Series & Live Sports</li>
+                    <li>IPL & Cricket streaming</li>
+                    <li>Multiple language content</li>
+                </ul>
+            </div>
+            <div class="detail-card canva">
+                <div>
+                    <div class="detail-name">🎨 Canva Pro</div>
+                </div>
+                <ul class="detail-features">
+                    <li>Premium templates</li>
+                    <li>Background remover</li>
+                    <li>Unlimited designs</li>
+                    <li>Team collaboration</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- HOW IT WORKS -->
+    <section id="how">
+        <div class="section-title">How It <span>Works</span></div>
+        <div class="section-sub">Get Premium Subscriptions in 3 Easy Steps!</div>
+        <div class="steps">
+            <div class="step">
+                <div class="step-num">1</div>
+                <div class="step-body">
+                    <h3>Select Your Plan</h3>
+                    <ul>
+                        <li>Browse Subprime plans</li>
+                        <li>Select the best plan for you</li>
+                        <li>Covering Music, OTT, and Productivity Apps</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="step">
+                <div class="step-num">2</div>
+                <div class="step-body">
+                    <h3>Make Secure Payment</h3>
+                    <ul>
+                        <li>Proceed to checkout</li>
+                        <li>Make payment via secure gateway</li>
+                        <li>256-bit SSL encryption ensured</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="step">
+                <div class="step-num">3</div>
+                <div class="step-body">
+                    <h3>Receive Instant Access</h3>
+                    <ul>
+                        <li>Get instant credentials</li>
+                        <li>Enjoy your premium apps immediately</li>
+                        <li>24/7 customer support</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+        <div class="steps-cta">
+            <a href="#apps" class="btn-primary">Get Started Now</a>
+        </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about">
+        <div class="section-title">About <span>Us</span></div>
+        <div class="section-sub">Affordable Premium Subscriptions, All in One Place!</div>
+        <div class="about-grid">
+            <div class="about-text">
+                <p>At Subprime, we make premium subscriptions affordable and accessible to everyone. We provide bundled
+                    access to Music, OTT Platforms, Productivity Tools, and Gaming at unbeatable prices.</p>
+                <div class="mission-card">
+                    <div class="mission-item">
+                        <div class="mission-dot"></div>
+                        <div>
+                            <h4>🎯 Mission</h4>
+                            <p>To make premium entertainment, music & productivity apps accessible to everyone at the
+                                best prices.</p>
+                        </div>
+                    </div>
+                    <div class="mission-item">
+                        <div class="mission-dot" style="background:var(--teal)"></div>
+                        <div>
+                            <h4 style="color:var(--teal)">🔭 Vision</h4>
+                            <p>To become India's leading platform for bundled subscriptions, offering seamless and
+                                affordable access to the best apps.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div>
+                <div class="stats-row">
+                    <div class="stat-box">
+                        <div class="val">500+</div>
+                        <div class="lbl">Happy Customers</div>
+                    </div>
+                    <div class="stat-box">
+                        <div class="val">4.9/5</div>
+                        <div class="lbl">Customer Rating</div>
+                    </div>
+                    <div class="stat-box">
+                        <div class="val">100%</div>
+                        <div class="lbl">Instant Delivery</div>
+                    </div>
+                </div>
+                <div
+                    style="margin-top:20px; background:var(--white); border-radius:var(--radius); padding:22px; box-shadow:var(--shadow);">
+                    <h4 style="font-weight:800;color:var(--navy);margin-bottom:12px;">FAQs ✦</h4>
+                    <ul style="list-style:none;display:flex;flex-direction:column;gap:8px;">
+                        <li style="display:flex;gap:8px;align-items:center;color:var(--gray);font-size:.9rem;"><span
+                                style="color:var(--teal)">✓</span> Instant Activation</li>
+                        <li style="display:flex;gap:8px;align-items:center;color:var(--gray);font-size:.9rem;"><span
+                                style="color:var(--teal)">✓</span> Secure Payments</li>
+                        <li style="display:flex;gap:8px;align-items:center;color:var(--gray);font-size:.9rem;"><span
+                                style="color:var(--teal)">✓</span> Affordable Pricing</li>
+                        <li style="display:flex;gap:8px;align-items:center;color:var(--gray);font-size:.9rem;"><span
+                                style="color:var(--teal)">✓</span> 24/7 Support</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- REFUND & REPLACEMENT -->
+    <section id="refund">
+        <div class="section-title">Refund & <span>Replacement</span> Policy</div>
+        <div class="section-sub">Your Satisfaction, Our Priority!</div>
+        <div class="refund-grid">
+            <div class="refund-card eligible">
+                <h3 style="color:var(--teal)">🔍 Eligible for Refund</h3>
+                <ul>
+                    <li><span>✓</span> Payment made but subscription not delivered within the promised time frame.</li>
+                    <li><span>✓</span> Wrong subscription provided or incorrect service.</li>
+                    <li><span>✓</span> Login credentials not working as promised.</li>
+                    <li><span>✓</span> Issues with order processing or service activation failures.</li>
+                </ul>
+            </div>
+            <div class="refund-card non">
+                <h3 style="color:#e57373">❌ Non-Refundable Cases</h3>
+                <ul>
+                    <li><span>✗</span> Once the subscription is activated successfully.</li>
+                    <li><span>✗</span> Change of mind after the activation.</li>
+                    <li><span>✗</span> Incorrect plan selection by the user.</li>
+                    <li><span>✗</span> Violation of terms due to account misuse or sharing.</li>
+                </ul>
+            </div>
+            <div class="refund-card replace">
+                <h3 style="color:var(--gold)">🔄 Easy Replacement</h3>
+                <ul>
+                    <li><span>✓</span> Ineligible for refund? We offer a hassle-free replacement policy.</li>
+                    <li><span>✓</span> Report any issue with your subscription.</li>
+                    <li><span>✓</span> We will quickly provide you with a working replacement for the same plan.</li>
+                </ul>
+            </div>
+        </div>
+        <div style="display:grid;grid-template-columns:1fr 1fr;gap:30px;margin-top:30px;flex-wrap:wrap;">
+            <div>
+                <h3 style="font-family:'Poppins',sans-serif;font-weight:800;color:var(--navy);margin-bottom:14px;">⏱
+                    Refund Process</h3>
+                <div class="refund-steps">
+                    <div class="refund-step"><span class="step-n">1</span>
+                        <div><strong>Contact Support</strong><br><span style="font-size:.87rem;color:var(--gray)">Reach
+                                out via +91 7080717710 or subprime342@gmail.com</span></div>
+                    </div>
+                    <div class="refund-step"><span class="step-n">2</span>
+                        <div><strong>Verify the Issue</strong><br><span
+                                style="font-size:.87rem;color:var(--gray)">Provide details/info about the problem for
+                                quick verification.</span></div>
+                    </div>
+                    <div class="refund-step"><span class="step-n">3</span>
+                        <div><strong>Refund / Replacement</strong><br><span
+                                style="font-size:.87rem;color:var(--gray)">Once verified, we will initiate the refund or
+                                replacement process.</span></div>
+                    </div>
+                </div>
+            </div>
+            <div
+                style="background:var(--sky);border-radius:var(--radius);padding:24px;display:flex;flex-direction:column;justify-content:center;gap:14px;">
+                <h3 style="font-family:'Poppins',sans-serif;font-weight:800;color:var(--navy);">📞 Support Contact</h3>
+                <p style="color:var(--gray);font-size:.93rem;">📱 +91 7080717710</p>
+                <p style="color:var(--gray);font-size:.93rem;">✉️ subprime342@gmail.com</p>
+                <a href="#contact" class="btn-primary" style="text-align:center;display:block;">Contact Support</a>
+                <p style="font-size:.82rem;color:var(--gray);">Available 9 AM – 9 PM | Mon–Sat · Response: Within 15
+                    Minutes</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- TESTIMONIALS -->
+    <section id="reviews">
+        <div class="section-title">Happy <span>Customers</span> ✦</div>
+        <div class="section-sub">What our customers say about us</div>
+        <div class="reviews-grid">
+            <div class="review-card">
+                <div class="review-header">
+                    <div class="avatar">R</div>
+                    <div>
+                        <div class="reviewer-name">Piyush</div>
+                        <div class="stars">★★★★★</div>
+                    </div>
+                </div>
+                <div class="review-text">"Fast delivery and genuine subscription. Highly recommended."</div>
+            </div>
+            <div class="review-card">
+                <div class="review-header">
+                    <div class="avatar" style="background:linear-gradient(135deg,#e91e8c,#f5a623)">S</div>
+                    <div>
+                        <div class="reviewer-name">Nigat</div>
+                        <div class="stars">★★★★★</div>
+                    </div>
+                </div>
+                <div class="review-text">"Received access within 3 minutes. Very smooth process!"</div>
+            </div>
+            <div class="review-card">
+                <div class="review-header">
+                    <div class="avatar" style="background:linear-gradient(135deg,#6366f1,#0B9E8A)">A</div>
+                    <div>
+                        <div class="reviewer-name">Amit lala</div>
+                        <div class="stars">★★★★★</div>
+                    </div>
+                </div>
+                <div class="review-text">"Best prices in the market. Got Netflix 1 year for just ₹1199. Amazing!"</div>
+            </div>
+            <div class="review-card">
+                <div class="review-header">
+                    <div class="avatar" style="background:linear-gradient(135deg,#f59e0b,#10b981)">P</div>
+                    <div>
+                        <div class="reviewer-name">Ragni</div>
+                        <div class="stars">★★★★★</div>
+                    </div>
+                </div>
+                <div class="review-text">"Support team is very responsive. Had a minor issue and it was resolved in 10
+                    minutes!"</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact">
+        <div class="section-title">Contact & <span>Support</span></div>
+        <div class="section-sub">We're Here to Help You!</div>
+        <div class="contact-methods">
+            <div class="contact-method">
+                <div class="cm-icon">📞</div>
+                <h4>Call Us</h4>
+                <p>+91 7080717710</p>
+                <a href="tel:+7080717710" class="btn-cm">Call Now</a>
+            </div>
+            <div class="contact-method">
+                <div class="cm-icon">💬</div>
+                <h4>WhatsApp</h4>
+                <p>+91 7080717710</p>
+                <a href="https://wa.me/7080717710" class="btn-cm">Chat Now</a>
+            </div>
+            <div class="contact-method">
+                <div class="cm-icon">✉️</div>
+                <h4>Email Us</h4>
+                <p>subprime342@gmail.com</p>
+                <a href="mailto:subprime342@gmail.com" class="btn-cm">Send Email</a>
+            </div>
+        </div>
+        <div style="display:flex;align-items:center;gap:8px;margin-bottom:30px;flex-wrap:wrap;">
+            <span style="color:var(--gray);font-size:.9rem;font-weight:600;">Or reach us via</span>
+            <a href="#" class="social-btn tw">𝕏</a>
+            <a href="#" class="social-btn fb">f</a>
+            <a href="#" class="social-btn ig">📷</a>
+        </div>
+        <div class="contact-grid">
+            <div>
+                <h3 style="font-family:'Poppins',sans-serif;font-weight:800;color:var(--navy);margin-bottom:8px;">Get in
+                    Touch</h3>
+                <p style="color:var(--gray);font-size:.9rem;margin-bottom:20px;">Have questions or need assistance? Fill
+                    out the form below, and we'll get back to you as soon as possible.</p>
+                <div class="contact-form">
+                    <input type="text" placeholder="👤 Your Name">
+                    <input type="email" placeholder="✉️ Your Email">
+                    <textarea placeholder="💬 Your Message"></textarea>
+                    <button class="btn-send" onclick="sendMessage()">Send Message</button>
+                </div>
+            </div>
+            <div>
+                <h3 style="font-family:'Poppins',sans-serif;font-weight:800;color:var(--navy);margin-bottom:16px;">FAQs
+                    & Help ✦</h3>
+                <div class="faqs-list">
+                    <div class="faq-item">
+                        <h5>How quickly will I receive my subscription credentials?</h5>
+                        <p>Within 5–15 minutes of successful payment, you'll receive your credentials instantly.</p>
+                    </div>
+                    <div class="faq-item">
+                        <h5>Can I change my subscription plan later?</h5>
+                        <p>Yes, you can upgrade or change your plan anytime by contacting our support team.</p>
+                    </div>
+                    <div class="faq-item">
+                        <h5>Is my payment information secure?</h5>
+                        <p>Absolutely. We use 256-bit SSL encryption and verified payment gateways.</p>
+                    </div>
+                    <div class="faq-item">
+                        <h5>What should I do if I face an issue with a subscription?</h5>
+                        <p>Contact us via WhatsApp or email. We'll resolve or replace your subscription within 15
+                            minutes.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- AVAILABILITY BAR -->
+    <div class="availability-bar">
+        <span>🕐 Available 9 AM – 9 PM | Mon–Sat</span>
+        <span><span class="av-dot"></span> Response Time: Within 15 Minutes</span>
+    </div>
+
+    <!-- FOOTER -->
+    <footer>
+        <p style="margin-bottom:8px;font-size:1rem;font-weight:800;color:#fff;">S Subprime</p>
+        <p>Trusted by <strong>500+</strong> Happy Customers Across India · <strong>Secure Payment</strong> ·
+            <strong>Direct 24×7 WhatsApp Support</strong></p>
+        <p style="margin-top:10px;font-size:.8rem;opacity:.6;">© 2024 Subprime. All rights reserved.</p>
+    </footer>
+
+    <!-- FLOATING CHAT -->
+    <a href="https://wa.me/7080717710" class="chat-fab">💬</a>
+
+    <script>
+        function toggleMenu() {
+            document.getElementById('navLinks').classList.toggle('open');
+        }
+        function switchTab(name, el) {
+            document.querySelectorAll('.apps-section').forEach(s => s.classList.remove('active'));
+            document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
+            document.getElementById('tab-' + name).classList.add('active');
+            el.classList.add('active');
+        }
+        function sendMessage() {
+            alert('Thank you! We\'ll get back to you shortly.');
+        }
+    </script>
+</body>
+
+</html>
